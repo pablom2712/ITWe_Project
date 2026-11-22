@@ -138,3 +138,85 @@ footer p {
     padding: 30px;
     text-align: center;
 }
+
+/* CSS - Contact */
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.info-card {
+    background-color: #f9f9f9;
+    border-left: 4px solid #26364e;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.info-card h4 {
+    margin-top: 0;
+    color: #26364e;
+}
+
+.info-card address {
+    font-style: normal;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.emergency-box {
+    background-color: #26364e;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 5px;
+}
+
+.emergency-box h4 {
+    margin-top: 0;
+}
+
+.emergency-box ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #f9f9f9;
+    padding: 25px;
+    border-radius: 5px;
+}
+
+.contact-form label {
+    font-weight: bold;
+    color: #26364e;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1em;
+}
+
+.contact-form button {
+    background-color: #26364e;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1em;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.contact-form button:hover {
+    background-color: #1a2536;
+}
