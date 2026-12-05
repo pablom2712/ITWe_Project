@@ -392,3 +392,27 @@ footer {
     color: #5996ce;
     margin-top: 0;
 }
+
+/* CSS - Food */
+.specialties {
+    margin-bottom: 40px;
+}
+
+.specialties h3,
+.restaurants-list h3 {
+    color: #26364e;
+    border-bottom: 2px solid #26364e;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.food-card {
+    display: flex;
+    gap: 20px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #e0e0e0;
+    align-items: center;
+}
